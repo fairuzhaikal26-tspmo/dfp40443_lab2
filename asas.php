@@ -11,16 +11,19 @@ foreach ($markah as $i => $m) {
  $gred = $m >= LULUS ? 'Lulus' : 'Gagal';
  echo 'Ujian ' . ($i + 1) . ": $m ($gred)<br>";
 }
+
 // Mengikut nilai: pemboleh ubah asal kekal | By value: the original is unchanged
 function tambah(int $n, int $bonus = 5): int
 {
  return $n + $bonus;
 }
+
 // Mengikut rujukan (&): pemboleh ubah asal berubah | By reference: the original changes
 function naikkan(int &$n, int $bonus = 5): void
 {
  $n += $bonus;
 }
+
 $a = 70;
 echo 'tambah(): ' . tambah($a) . ", a = $a<br>"; // 75, a = 70
 naikkan($a);

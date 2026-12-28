@@ -15,3 +15,11 @@ function getWorkshops(): array
  ['code' => 'BKL03', 'title' => 'Bootstrap Responsif', 'hours' => 4, 'fee' => 45.50],
  ];
 }
+
+function totalFee(array $workshops): float{
+    $totalFee = 0.0;
+    foreach($workshops as $w){
+        $totalFee = $totalFee + $w['fee'];
+    }
+    return $totalFee;
+}

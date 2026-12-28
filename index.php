@@ -18,7 +18,12 @@ $workshops = getWorkshops();
     <div class="table-responsive">
         <table class="table table-bordered">
             <thead>
-            <tr><th>Kod</th><th>Nama Bengkel</th><th>Jam</th><th>Yuran</th></tr>
+            <tr>
+                <th>Kod</th>
+                <th>Nama Bengkel</th>
+                <th>Jam</th>
+                <th>Yuran</th>
+            </tr>
             </thead>
             <tbody>
             <?php foreach ($workshops as $w): ?>
@@ -29,6 +34,10 @@ $workshops = getWorkshops();
                 <td><?= formatRinggit($w['fee']) ?></td>
             </tr>
             <?php endforeach; ?>
+            <tr>
+                <th>Total Fee : </th>
+                <td><?= formatRinggit(totalFee($workshops)) ?></td>
+            </tr>
             </tbody>
         </table>
     </div>
